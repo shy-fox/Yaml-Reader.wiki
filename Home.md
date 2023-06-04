@@ -23,7 +23,7 @@ io.shiromi.saml
 
 ## Overview
 <ul>
-<li><a href="#">Types</a><p />
+<li><a href="https://github.com/shy-fox/Yaml-Reader/wiki/Types">Types</a><p />
 <ul>
 <li>StringType</li>
 </ul></li>
