@@ -8,3 +8,23 @@ Show dev link and blog.
 <a href="https://shy-fox.github.io/Yaml-Reader/dev/">Website</a>
 <p>Nothing here now...silence</p>
 </details>
+
+The current structure is as follows:
+```
+io.shiromi.saml
+    ├─ annotations
+    ├─ elements
+    ├─ exceptions
+    ├─ functions
+    ├─ streams
+    ├─ tools
+    └─ types
+```
+
+## Overview
+<ul>
+<li><a href="#">Types</a><p />
+<ul>
+<li>StringType</li>
+</ul></li>
+</ul>
